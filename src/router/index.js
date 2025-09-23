@@ -10,7 +10,13 @@ import DenturesView from "@/views/users/DenturesView.vue";
 import RootCanalTreatmentView from "@/views/users/Root canal treatmentView.vue";
 import WisdomTeethView from "@/views/users/Wisdom teethView.vue";
 import ContactView from "@/views/users/ContactView.vue";
+import SuccessView from "@/views/users/SuccessView.vue";
 
+//Admin site
+import LoginView from "@/views/admin/LoginView.vue";
+import DashboardView from "@/views/admin/DashboardView.vue";
+import ListView from "@/views/admin/user/ListView.vue";
+import UpdateView from "@/views/admin/user/UpdateView.vue";
 
 
 const router = createRouter({
@@ -66,6 +72,33 @@ const router = createRouter({
       path: "/contact-us",
       name: "contactus",
       component: ContactView,
+    },
+    {
+      path: "/success",
+      name: "success",
+      component: SuccessView,
+    },
+    
+    // Admin site
+    {
+      path: "/admin/login",
+      name: "login",
+      component: LoginView,
+    },
+    {
+      path: "/admin/dashboard",
+      name: "dashboard",
+      component: DashboardView,
+    },
+    {
+      path: "/admin/userappointments",
+      name: "appointments",
+      component: ListView,
+    },
+    {
+      path: "/admin/userupdete",
+      name: "userupdate",
+      component: UpdateView,
     },
   ],
 });

@@ -61,7 +61,7 @@ import wallet from "@/components/images/wallet.vue";
         </div>
         <div class="flex flex-col items-center">
           <clipboard></clipboard>
-          <h1>การรักษาฌแพาะบุคคล</h1>
+          <h1>การรักษาเฉพาะบุคคล</h1>
         </div>
         <div class="flex flex-col items-center">
           <teeth></teeth>
